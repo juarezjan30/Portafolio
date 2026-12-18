@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Janeth Juárez Cardozo | Diseñadora Instruccional</title>
+<meta name="claude:search" content="Portafolio profesional de una diseñadora instruccional mexicana. Muestra impacto, proyectos de recursos interactivos filtrables por nivel (secundaria, bachillerato, multigrado), metodologías como DUA y ADDIE, herramientas y datos de contacto. Estilo editorial en azul marino y turquesa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0F2942;--teal:#0D9488;--bg:#F8FAFC;--card:#FFFFFF;--text:#1E2B3A;--muted:#52627A;
+  --line:#E2E8F0;--accent-text:#0B7A70;--tint:#E6F4F2;--shadow:0 2px 6px rgba(15,41,66,.06),0 8px 24px rgba(15,41,66,.06);
+  --hero-bg:#0F2942;--hero-text:#F8FAFC;--hero-muted:#B8C7D9;--nav-bg:rgba(248,250,252,.92);
+  --serif:"Roboto",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--sans:"Roboto",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0A1622;--card:#112437;--text:#E6EDF3;--muted:#9FB1C5;--line:#22384D;--accent-text:#2DD4BF;--tint:#0F3A3E;--shadow:0 2px 6px rgba(0,0,0,.3);--hero-bg:#0F2942;--nav-bg:rgba(10,22,34,.92);color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0A1622;--card:#112437;--text:#E6EDF3;--muted:#9FB1C5;--line:#22384D;--accent-text:#2DD4BF;--tint:#0F3A3E;--shadow:0 2px 6px rgba(0,0,0,.3);--hero-bg:#0F2942;--nav-bg:rgba(10,22,34,.92);color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--serif);color:var(--navy);margin:0;line-height:1.15;font-weight:600}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h2,:root:not([data-theme="light"]) h3{color:#F1F5F9}}
+:root[data-theme="dark"] h2,:root[data-theme="dark"] h3{color:#F1F5F9}
+section{padding:72px 0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+.lead{color:var(--muted);max-width:62ch;margin:0 0 36px}
+
+/* nav */
+header{position:fixed;top:0;left:0;right:0;z-index:20;padding-top:env(safe-area-inset-top,0px);background:var(--nav-bg);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;height:64px}
+.brand{font:600 20px var(--serif);color:var(--navy);text-decoration:none;white-space:nowrap}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand{color:#F1F5F9}}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+nav a{display:block;padding:8px 12px;border-radius:8px;text-decoration:none;font-size:15px;font-weight:500;color:var(--muted)}
+nav a:hover{color:var(--accent-text);background:var(--tint)}
+.btn{display:inline-block;background:var(--teal);color:#fff;font:600 15px var(--sans);padding:11px 20px;border-radius:10px;text-decoration:none;border:0;cursor:pointer;transition:background .2s}
+.btn:hover{background:#0B7A70}
+.btn.ghost{background:transparent;border:1.5px solid currentColor}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.menu-toggle{display:none;background:none;border:1.5px solid var(--line);color:var(--text);border-radius:8px;padding:8px 12px;font:500 15px var(--sans);cursor:pointer}
+.nav-cta{padding:9px 16px}
+@media (max-width:900px){
+  .menu-toggle{display:block}
+  nav{position:absolute;top:100%;left:0;right:0;background:var(--card);border-bottom:1px solid var(--line);display:none;padding:8px 22px 16px}
+  nav.open{display:block}
+  nav ul{flex-direction:column}
+  .nav-cta{display:none}
+}
+
+/* hero */
+#inicio{background:var(--hero-bg);color:var(--hero-text);padding:calc(env(safe-area-inset-top,0px) + 132px) 0 80px}
+#inicio h1{color:var(--hero-text);font-size:clamp(34px,6vw,62px);max-width:20ch;letter-spacing:-.01em}
+.role{color:var(--hero-muted);font-size:clamp(17px,2vw,20px);margin:22px 0 0;max-width:56ch}
+.value{font:500 clamp(20px,2.6vw,27px)/1.45 var(--serif);max-width:34em;margin:34px 0 0;padding-left:20px;border-left:3px solid #2DD4BF}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
+.btn.light{background:#F8FAFC;color:#0F2942}
+.btn.light:hover{background:#E2E8F0}
+.meta{margin-top:44px;color:var(--hero-muted);font-size:15px;display:flex;flex-wrap:wrap;gap:6px 28px}
+.meta span{display:block}
+
+/* impacto */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:40px}
+.stat{background:var(--card);border-radius:14px;padding:26px;box-shadow:var(--shadow);border-top:4px solid var(--teal)}
+.stat b{display:block;font:600 52px/1 var(--serif);color:var(--accent-text)}
+.stat p{margin:12px 0 0;color:var(--muted);font-size:15px}
+.jobs{display:grid;gap:16px}
+.job{background:var(--card);border-radius:14px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.job summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:3px 16px;align-items:center;padding:20px 24px;border-radius:14px}
+.job summary::-webkit-details-marker{display:none}
+.job summary:hover{background:var(--tint)}
+.job summary::after{content:"+";grid-column:2;grid-row:1/4;width:38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;font:500 24px/1 var(--sans)}
+.job[open] summary::after{content:"–"}
+.job .t{grid-column:1;font:600 21px/1.25 var(--serif);color:var(--text)}
+.job .org{grid-column:1;font-weight:600;color:var(--accent-text);font-size:15.5px}
+.job .when{grid-column:1;color:var(--muted);font-size:14.5px}
+.job-body{padding:4px 24px 22px;border-top:1px solid var(--line)}
+.job ul{margin:16px 0 0;padding-left:20px;display:grid;gap:10px;font-size:16px}
+.job .res{margin-top:10px;font-weight:600;color:var(--text)}
+@media (max-width:760px){.stats{grid-template-columns:1fr}}
+
+/* casos */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chip{font:500 15px var(--sans);padding:9px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--text);cursor:pointer}
+.chip:hover{border-color:var(--teal)}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .chip[aria-pressed="true"]{background:var(--teal);border-color:var(--teal)}}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+@media (max-width:760px){.grid{grid-template-columns:1fr}}
+.case{background:var(--card);border-radius:14px;padding:26px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:14px}
+.case[hidden]{display:none}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-size:13.5px;font-weight:600;padding:4px 12px;border-radius:999px;background:var(--tint);color:var(--accent-text)}
+.tag.grade{background:transparent;border:1px solid var(--line);color:var(--muted);font-weight:500}
+.case h3{font-size:23px}
+.field{margin:0}
+.field dt{font-weight:600;font-size:15px;color:var(--navy)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .field dt{color:#F1F5F9}}
+.field dd{margin:2px 0 12px;font-size:15.5px;color:var(--muted)}
+.todo{background:repeating-linear-gradient(135deg,transparent 0 8px,rgba(13,148,136,.06) 8px 16px);border:1.5px dashed var(--teal);border-radius:8px;padding:9px 12px;color:var(--accent-text)!important;font-size:14.5px!important}
+.case .btn{margin-top:auto;text-align:center}
+.btn[aria-disabled="true"]{background:transparent;color:var(--accent-text);border:1.5px dashed var(--teal);cursor:not-allowed}
+.empty{display:none}
+
+/* metodología */
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:900px){.cols{grid-template-columns:1fr}}
+.box{background:var(--card);border-radius:14px;padding:24px;box-shadow:var(--shadow)}
+.box h3{font-size:21px;margin-bottom:14px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.pills li{font-size:14.5px;padding:6px 12px;border-radius:8px;background:var(--bg);border:1px solid var(--line)}
+.edu{margin-top:44px}
+.edu h3{font-size:26px;margin-bottom:16px}
+.edu-list{display:grid;gap:14px}
+.edu-item{background:var(--card);border-radius:14px;padding:20px 24px;box-shadow:var(--shadow);display:grid;grid-template-columns:130px 1fr;gap:6px 24px}
+.edu-item .yr{color:var(--accent-text);font-weight:600}
+.edu-item b{display:block;font-size:17px}
+.edu-item span{color:var(--muted);font-size:15px}
+@media (max-width:640px){.edu-item{grid-template-columns:1fr}}
+
+/* metodologia v2 */
+.mfilters{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:24px}
+.mchip{font:500 15px var(--sans);padding:9px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--text);cursor:pointer}
+.mchip:hover{border-color:var(--teal)}
+.mchip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mchip[aria-pressed="true"]{background:var(--teal);border-color:var(--teal)}}
+.mcount{margin-left:auto;font-size:14px;font-weight:600;color:var(--muted)}
+.areas{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+@media (max-width:760px){.areas{grid-template-columns:1fr}.mcount{margin-left:0;width:100%}}
+.area{background:var(--card);border-radius:14px;padding:24px;box-shadow:var(--shadow);border-top:3px solid var(--teal)}
+.area[hidden]{display:none}
+.area header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px}
+.area h3{font-size:22px}
+.num{font:600 14px var(--sans);color:var(--accent-text)}
+.area>p{margin:0 0 16px;color:var(--muted);font-size:15.5px}
+.pills li.k{background:var(--tint);border-color:var(--teal);font-weight:600}
+.pills li.todo{border-style:dashed}
+
+.ev{margin:16px 0 0!important;padding-top:12px;border-top:1px solid var(--line);font-size:14.5px!important;color:var(--muted)}
+.ev b{color:var(--accent-text)}
+/* alternancia azul marino y blanco */
+#impacto,#metodologia{background:var(--card)}
+#impacto .stat,#impacto .job,#metodologia .area,#metodologia .edu-item{background:var(--bg);border:1px solid var(--line);box-shadow:none}
+#metodologia .pills li:not(.k){background:var(--card)}
+#proyectos{background:var(--hero-bg);color:var(--hero-text)}
+#proyectos h2{color:var(--hero-text)}
+#proyectos .lead{color:var(--hero-muted)}
+#proyectos .chip{background:transparent;border-color:rgba(255,255,255,.4);color:#fff}
+#proyectos .chip:hover{border-color:#2DD4BF}
+#proyectos .chip[aria-pressed="true"]{background:#fff;border-color:#fff;color:#0F2942}
+#proyectos .case{border:1px solid rgba(255,255,255,.14)}
+/* contacto */
+#contacto{background:var(--hero-bg);color:var(--hero-text)}
+#contacto h2{color:var(--hero-text)}
+#contacto .lead{color:var(--hero-muted)}
+.contact{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.info{display:grid;gap:6px;color:var(--hero-muted);font-size:16px}
+.info a{color:var(--hero-text)}
+footer{padding:22px 0;text-align:center;font-size:14px;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#inicio">Janeth Juárez</a>
+    <nav id="nav" aria-label="Principal">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#impacto">Impacto</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#metodologia">Metodología y Herramientas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <a class="btn nav-cta" href="mailto:juarezjan30@gmail.com">Escríbeme</a>
+    <button class="menu-toggle" id="toggle" aria-expanded="false" aria-controls="nav">Menú</button>
+  </div>
+</header>
+
+<main>
+<section id="inicio">
+  <div class="wrap">
+    <h1>Janeth Juárez Cardozo</h1>
+    <p class="role">Diseñadora instruccional | Diseñadora curricular</p>
+    <p class="value">Uno la lógica estructural de la Ingeniería Civil con la comprensión humana de la Psicología para transformar contenidos complejos en experiencias de aprendizaje inclusivas, interactivas y fáciles de recorrer.</p>
+    <div class="hero-actions">
+      <a class="btn light" href="#proyectos">Ver proyectos</a>
+      <a class="btn ghost" href="mailto:juarezjan30@gmail.com">Contactar por correo</a>
+    </div>
+    <div class="meta">
+      <span>Más de 10 años de experiencia educativa</span>
+      <span>Secundaria, bachillerato y educación para jóvenes y adultos</span>
+      <span>Modalidades presencial y en línea</span>
+    </div>
+  </div>
+</section>
+
+<section id="impacto">
+  <div class="wrap">
+    <h2>Impacto y experiencia</h2>
+    <p class="lead">Resultados de mi trabajo en aulas presenciales y virtuales.</p>
+    <div class="stats">
+      <div class="stat"><b>100%</b><p>de retención en grupos de 30 estudiantes en línea</p></div>
+      <div class="stat"><b>95%</b><p>de aprobación en Acuerdo 286 SEP / INEA</p></div>
+      <div class="stat"><b>+10</b><p>años de experiencia educativa</p></div>
+    </div>
+    <div class="jobs">
+      <details class="job">
+        <summary><span class="t">Tutora escolar y docente de inclusión</span><span class="org">Mind and Heart</span><span class="when">Ene 2025 – Jun 2026 | Modalidad en línea</span></summary>
+        <div class="job-body"><ul>
+          <li>Diseñé planeaciones didácticas y guías de ejercicios bajo el marco de Diseño Universal para el Aprendizaje (DUA) y ajustes razonables para población neurodivergente.</li>
+          <li>Configuré y administré aulas virtuales en Google Classroom, estructurando actividades, evaluaciones y el seguimiento continuo del progreso de cada estudiante.</li>
+          <li>Brindé tutoría académica y contención socioemocional a grupos de 30 estudiantes, alcanzando una retención del 100%, además de orientar a familias.</li>
+        </ul></div>
+      </details>
+      <details class="job">
+        <summary><span class="t">Coordinadora de profesores y bienestar estudiantil</span><span class="org">Aprender México</span><span class="when">Jul 2023 – Ene 2025 | Modalidad en línea</span></summary>
+        <div class="job-body"><ul>
+          <li>Diseñé materiales interactivos, guías de ejercicios y recursos didácticos digitales para la práctica y reforzamiento de estudiantes.</li>
+          <li>Monitoreé indicadores educativos para prevenir la deserción escolar y retroalimentar la práctica docente. Impartí talleres de actualización para profesores y lideré procesos de mediación y resolución de conflictos.</li>
+        </ul></div>
+      </details>
+      <details class="job">
+        <summary><span class="t">Docente y mentora académica (Ciencias y Matemáticas)</span><span class="org">CEyT de México</span><span class="when">Mar 2017 – Dic 2023 | Modalidad presencial y en línea</span></summary>
+        <div class="job-body"><ul>
+          <li>Elaboré planeaciones didácticas, manuales académicos y guías de ejercicios para matemáticas y ciencias, dirigidos a adolescentes, jóvenes y adultos en preparación para concluir el bachillerato.</li>
+          <li>Diseñé bancos de reactivos y formularios de evaluación en Google Forms para su integración en la plataforma institucional de CEyT.</li>
+          <li>Apliqué estrategias de aprendizaje activo (ABP y entrenamiento en pensamiento crítico) y mentoría personalizada, logrando un 95% de aprobación en Acuerdo 286 SEP / INEA.</li>
+        </ul></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="proyectos">
+  <div class="wrap">
+    <h2>Proyectos de portafolio</h2>
+    <p class="lead">Recursos interactivos por nivel educativo. Filtra para ver los de tu interés.</p>
+    <div class="filters" role="group" aria-label="Filtrar proyectos por nivel">
+      <button class="chip" data-f="todos" aria-pressed="true">Todos</button>
+      <button class="chip" data-f="secundaria" aria-pressed="false">Secundaria</button>
+      <button class="chip" data-f="bachillerato" aria-pressed="false">Bachillerato</button>
+      <button class="chip" data-f="multigrado" aria-pressed="false">Multigrado</button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="metodologia">
+  <div class="wrap">
+    <h2>Metodología y herramientas</h2>
+    <p class="lead">Filtra por área para ver cómo diseño, construyo, evalúo y acompaño experiencias de aprendizaje, con ejemplos de mis proyectos.</p>
+    <div class="mfilters" role="group" aria-label="Filtrar por área">
+      <button class="mchip" data-a="todas" aria-pressed="true">Todas (4)</button>
+      <button class="mchip" data-a="dua" aria-pressed="false">Diseño instruccional y DUA</button>
+      <button class="mchip" data-a="ia" aria-pressed="false">Recursos y contenidos</button>
+      <button class="mchip" data-a="lms" aria-pressed="false">Entornos virtuales y evaluación</button>
+      <button class="mchip" data-a="soft" aria-pressed="false">Implementación y mejora continua</button>
+      <span class="mcount" id="mcount" aria-live="polite">Mostrando 4 de 4 áreas</span>
+    </div>
+    <div class="areas">
+      <article class="area" data-a="dua">
+        <header><h3>Diseño instruccional y metodologías</h3><span class="num">01</span></header>
+        <p>Planeación de experiencias formativas accesibles, con objetivos claros y evaluación centrada en el progreso de cada estudiante.</p>
+        <ul class="pills"><li class="k">Fundamentos del modelo ADDIE</li><li class="k">Diseño Universal para el Aprendizaje (DUA)</li><li>Codiseño curricular</li><li>Diseño de objetivos de aprendizaje</li><li>Evaluación formativa</li><li>Aprendizaje Basado en Proyectos (ABP)</li><li>Ajustes razonables para población neurodivergente</li><li>Proyecto DIA</li></ul>
+        <p class="ev">Guía de ejercicios de Matemáticas, Cómic didáctico de Biología y Manual multigrado del cubo de Rubik.</p>
+      </article>
+      <article class="area" data-a="ia">
+        <header><h3>Desarrollo de recursos y contenidos</h3><span class="num">02</span></header>
+        <p>Creación de manuales, guías y materiales para ciencias y matemáticas, con IA generativa como apoyo para ideación, adaptación y simplificación de instrucciones.</p>
+        <ul class="pills"><li class="k">Manuales académicos</li><li class="k">Guías de ejercicios</li><li>Cómic didáctico</li><li>Instructivos paso a paso</li><li>Materiales interactivos</li><li class="k">Canva</li><li class="k">Genially</li><li>Wordwall</li><li>Kahoot</li><li>Quizizz</li><li>Padlet</li><li class="k">Gemini</li><li class="k">Claude</li><li class="k">ChatGPT</li><li>Meta AI</li></ul>
+        <p class="ev">Cómic didáctico de Biología, Instructivo de inscripción al examen final y Manual del cubo de Rubik.</p>
+      </article>
+      <article class="area" data-a="lms">
+        <header><h3>Entornos virtuales de aprendizaje y evaluación</h3><span class="num">03</span></header>
+        <p>Configuración y administración de aulas virtuales, automatización de evaluaciones y seguimiento continuo del progreso estudiantil.</p>
+        <ul class="pills"><li class="k">Google Classroom</li><li class="k">Moodle</li><li class="k">Google Forms (bancos de reactivos y formularios automatizados)</li><li>Google Workspace</li><li>Paquetería Office</li><li>Zoom</li><li>Meet</li></ul>
+        <p class="ev">Banco de reactivos de Química y aulas en Google Classroom con grupos de 30 estudiantes.</p>
+      </article>
+      <article class="area" data-a="soft">
+        <header><h3>Implementación, seguimiento y mejora continua</h3><span class="num">04</span></header>
+        <p>Acompañamiento académico y socioemocional, monitoreo de indicadores para prevenir la deserción escolar y formación docente para retroalimentar la práctica.</p>
+        <ul class="pills"><li class="k">Tutoría académica</li><li class="k">Contención socioemocional</li><li>Mentoría personalizada</li><li>Prevención de deserción escolar</li><li>Monitoreo de indicadores educativos</li><li>Talleres de actualización docente</li><li>Mediación y resolución de conflictos</li><li>Orientación a familias</li></ul>
+        <p class="ev">100% de retención en grupos de 30 estudiantes y 95% de aprobación en Acuerdo 286 SEP / INEA.</p>
+      </article>
+    </div>
+    <div class="edu">
+      <h3>Formación académica</h3>
+      <div class="edu-list">
+        <div class="edu-item"><div class="yr">2023–2026</div><div><b>Licenciatura en Psicología</b><span>UNAM – FES Iztacala (SUAyED). Egresada, título en trámite.</span></div></div>
+        <div class="edu-item"><div class="yr">2012–2016</div><div><b>Ingeniería Civil</b><span>UNAM – FES Aragón. Cédula profesional: 11540466.</span></div></div>
+        <div class="edu-item"><div class="yr">2024</div><div><b>Neurodesarrollo, Evaluación formativa y Codiseño (60 hrs)</b><span>UPN Tamaulipas. Formación complementaria.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="wrap">
+    <h2>Trabajemos juntos</h2>
+    <p class="lead">Escríbeme para hablar de tu proyecto de aula virtual, materiales inclusivos o tutoría académica.</p>
+    <div class="contact">
+      <a class="btn light" href="mailto:juarezjan30@gmail.com">Enviar correo</a>
+      <a class="btn ghost" href="tel:+525542347656">Llamar al 55 4234 7656</a>
+    </div>
+    <div class="info">
+      <span>Correo: <a href="mailto:juarezjan30@gmail.com">juarezjan30@gmail.com</a></span>
+      <span>Teléfono: 55 4234 7656</span>
+      <span>Ubicación: Venustiano Carranza, CDMX</span>
+    </div>
+  </div>
+</section>
+</main>
+<footer>Janeth Juárez Cardozo</footer>
+
+<script>
+/* Edita aquí tus proyectos y enlaces. Reemplaza los textos [COMPLETAR...] y [INSERTAR ENLACE N]. */
+var CASES=[
+ {cat:["secundaria"],materia:"Matemáticas",grado:"1ro de secundaria",titulo:"Guía de ejercicios de Matemáticas",reto:"Facilitar la práctica y el reforzamiento académico en matemáticas para estudiantes de 1.º de secundaria, atendiendo distintos ritmos de aprendizaje y necesidades de accesibilidad en modalidad en línea.",enfoque:"Estructuración de una guía de ejercicios bajo el marco de Diseño Universal para el Aprendizaje (DUA) y ajustes razonables (con apoyo de IA generativa para la adaptación de materiales), integrada con seguimiento continuo del progreso y evaluación formativa en Google Classroom.",resultado:"",herr:"Canva, Google Classroom y apoyo de IA generativa (Gemini).",link:"https://canva.link/amdxupgp2innh6j"},
+ {cat:["bachillerato"],materia:"Química",grado:"Bachillerato",titulo:"Banco de reactivos y evaluación automatizada",reto:"Evaluar de forma ágil y estandarizada los aprendizajes de Química en adolescentes, jóvenes y adultos que se preparan para concluir el bachillerato.",enfoque:"Diseño de un banco de reactivos en línea y formularios automatizados en Google Forms, integrados a la plataforma institucional para dar seguimiento al avance en ciencias y respaldar la preparación hacia la certificación (Acuerdo 286 SEP).",resultado:"",herr:"Google Forms (formularios automatizados) y plataforma institucional.",link:"https://forms.gle/Ni2mgsbXao9pKYbc8"},
+ {cat:["bachillerato"],materia:"Examen de acreditación",grado:"Bachillerato",titulo:"Instructivo para inscripción al examen final de bachillerato (CENEVAL / COLBACH)",reto:"Guiar de manera clara y sin confusiones a adolescentes, jóvenes y adultos en preparación para concluir el bachillerato sobre los pasos y requisitos para completar su inscripción al examen final.",enfoque:"Diseño de una guía instruccional secuenciada en pasos visuales concretos para facilitar el trámite autónomo, integrada al acompañamiento y mentoría personalizada rumbo a la certificación (Acuerdo 286 SEP).",resultado:"",herr:"Genially, formato digital/PDF para consulta de estudiantes.",link:"https://view.genially.com/66aa64d5ea7e20db448139cd"},
+ {cat:["secundaria"],materia:"Biología",grado:"1ro de secundaria",titulo:"Cómic didáctico de investigación: El detective de los microorganismos",reto:"Transformar el estudio de enfermedades infecciosas (tuberculosis, influenza, salmonelosis, COVID-19 y dengue) en una actividad visual y participativa para estudiantes de 1.º de secundaria, guiándolos a investigar por cuenta propia el microorganismo causal, las vías de transmisión, los síntomas y las acciones de prevención en lugar de memorizar definiciones.",enfoque:"Diseño de una narrativa gráfica guiada bajo principios de aprendizaje activo y Diseño Universal para el Aprendizaje (DUA). En lugar de presentar texto expositivo tradicional, el recurso utiliza un formato de cómic protagonizado por un personaje detective que invita al estudiante a investigar cinco enfermedades. Cada apartado combina apoyos visuales (ilustraciones de microorganismos, órganos afectados, vías de contagio y prevención) con recuadros estructurados para que el alumno complete de forma autónoma el agente causal, la transmisión, los síntomas y las medidas de prevención.",resultado:"",herr:"Canva (formato PDF imprimible con diseño de viñetas, apoyos visuales de anatomía y microorganismos).",link:"https://canva.link/f51mw448m8s7q6j"},
+ {cat:["multigrado"],extra:"Material multigrado",materia:"Razonamiento lógico-matemático",grado:"",titulo:"Manual paso a paso para armar el cubo de Rubik",reto:"Diseñar un manual único de pensamiento lógico-matemático que funcione de manera simultánea para dos niveles distintos (secundaria y bachillerato), desglosando secuencias de pasos y algoritmos de forma clara y accesible.",enfoque:"Elaboración de un manual instructivo secuenciado bajo fundamentos de Diseño Universal para el Aprendizaje (DUA), metodologías activas y entrenamiento en pensamiento crítico, estructurando el armado del cubo en fases progresivas para guiar el aprendizaje autónomo en ambos niveles.",resultado:"",herr:"Canva y Gemini/ChatGPT (para redactar y simplificar las instrucciones).",link:"https://canva.link/tdqcb7tqw3jq7gl"}
+];
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function field(l,v){var t=v.charAt(0)==="["?' class="todo"':'';return '<dt>'+l+'</dt><dd'+t+'>'+esc(v)+'</dd>'}
+var grid=document.getElementById('grid');
+grid.innerHTML=CASES.map(function(c,i){
+  var ok=c.link.charAt(0)!=="[";
+  var btn=ok?'<a class="btn" href="'+esc(c.link)+'" target="_blank" rel="noopener">Ver recurso</a>'
+            :'<a class="btn" aria-disabled="true" role="link" title="Falta el enlace" href="#proyectos" onclick="return false">Ver recurso '+esc(c.link)+'</a>';
+  return '<article class="case" data-cat="'+c.cat.join(' ')+'"><div class="tags">'+
+   (c.extra?'<span class="tag">'+esc(c.extra)+'</span>':'')+
+   '<span class="tag">'+esc(c.materia)+'</span>'+(c.grado?'<span class="tag grade">'+esc(c.grado)+'</span>':'')+'</div>'+
+   '<h3'+(c.titulo.charAt(0)==="["?' class="todo" style="font:500 16px var(--sans)"':'')+'>'+esc(c.titulo)+'</h3>'+
+   '<dl class="field">'+field('Reto',c.reto)+field('Enfoque y solución',c.enfoque)+field('Herramientas usadas',c.herr)+'</dl>'+btn+'</article>';
+}).join('');
+var chips=document.querySelectorAll('.chip');
+chips.forEach(function(ch){ch.addEventListener('click',function(){
+  var f=ch.getAttribute('data-f');
+  chips.forEach(function(x){x.setAttribute('aria-pressed',x===ch?'true':'false')});
+  document.querySelectorAll('.case').forEach(function(card){
+    card.hidden=!(f==='todos'||card.getAttribute('data-cat').split(' ').indexOf(f)>-1);
+  });
+})});
+var nav=document.getElementById('nav'),tg=document.getElementById('toggle');
+tg.addEventListener('click',function(){var o=nav.classList.toggle('open');tg.setAttribute('aria-expanded',o)});
+nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');tg.setAttribute('aria-expanded','false')}});
+
+/* Metodología: filtro por área */
+var AREAS=document.querySelectorAll(".area"),MC=document.querySelectorAll(".mchip"),cnt=document.getElementById("mcount");
+MC.forEach(function(b){b.addEventListener("click",function(){
+  var a=b.getAttribute("data-a"),n=0;
+  MC.forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});
+  AREAS.forEach(function(el){var s=a==="todas"||el.getAttribute("data-a")===a;el.hidden=!s;if(s)n++});
+  cnt.textContent="Mostrando "+n+" de "+AREAS.length+" áreas";
+})});
+</script>
+</body>
+</html>
